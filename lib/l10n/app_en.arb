@@ -1,0 +1,69 @@
+{
+  "appTitle": "Aljazeera Print",
+  "idPhotoTitle": "ID / Passport Photo",
+  "idPhotoSubtitle": "Crop, clean background, and arrange photos for printing",
+  "generalPrintTitle": "Print File or Image",
+  "generalPrintSubtitle": "Print PDF files or images over the network",
+  "selectPhoto": "Select Photo",
+  "camera": "Camera",
+  "gallery": "Gallery",
+  "noPhotoSelected": "No photo selected yet",
+  "proceedToGridPreview": "Proceed to Grid Preview",
+  "gridPreviewTitle": "Print Grid Preview",
+  "selectLayout": "Select photo count per page:",
+  "photosCount": "{count} Photos",
+  "proceedToPrint": "Proceed to Print Settings",
+  "printerScannerTitle": "Print Server Settings",
+  "scanNetwork": "Scan Local Network",
+  "scanning": "Scanning network...",
+  "manualConnect": "Enter Print Server Address",
+  "ipAddress": "Print Server IP Address",
+  "connect": "Test Connection",
+  "connected": "Successfully connected to the print server",
+  "connectionFailed": "Failed to connect to the print server",
+  "foundPrinters": "IPP print servers discovered:",
+  "printerScannerSubtitle": "Configure and test the IPP print server connection",
+  "autoScanNetwork": "Search for Print Servers",
+  "scanningNetwork": "Scanning local network...",
+  "noPrintersFound": "No available print servers found",
+  "selectPrinter": "Select a print server:",
+  "connectedPrinter": "Connected print server: {ip}",
+  "printerPort": "Port: {port}",
+  "noPrinterConnected": "No print server configured yet",
+  "disconnectPrinter": "Remove Print Server Settings",
+  "printerDisconnected": "Print server settings removed successfully",
+  "editBackground": "Edit Background",
+  "chooseBgColor": "Choose official background color:",
+  "whiteColor": "White (Official)",
+  "blueColor": "Light Blue",
+  "greyColor": "Light Grey",
+  "invalidIpv4": "Enter a valid IPv4 address, such as 192.168.1.20",
+  "connectedButSaveFailed": "Connected, but the print server settings could not be saved.",
+  "testDataSent": "Print job sent to the IPP server. Check the resulting job file.",
+  "testDataFailed": "Failed to send the print job. Check the server address, connectivity, and IPP settings.",
+  "savedPrinterClearFailed": "Could not clear the saved print server settings.",
+  "scanFailed": "An error occurred during scanning. Check the network and try again.",
+  "scanFoundDevices": "Found {count} devices responding over the network.",
+  "@scanFoundDevices": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "currentScanRange": "The print server must be reachable over the network on port 631 using IPP/HTTPS.",
+  "devicePortStatus": "Server responds on port 631 — verify IPP support",
+  "savedAddress": "Saved print server address: {ip}:{port}",
+  "@savedAddress": {
+    "placeholders": {
+      "ip": {
+        "type": "String"
+      },
+      "port": {
+        "type": "int"
+      }
+    }
+  },
+  "testSendData": "Test Print Job",
+  "ipExample": "e.g. 172.16.4.165 or 10.0.2.2"
+}
