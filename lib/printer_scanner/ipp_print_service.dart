@@ -10,7 +10,7 @@ class IppPrintService {
   static const String printerPath = '/ipp/print';
 
   static const String expectedCertificateSha1 =
-      '2044146ECF6B41721316D08D2B5E67D4B2D31085';
+      '';
 
   static Future<bool> printImage({
     required Uint8List imageBytes,
